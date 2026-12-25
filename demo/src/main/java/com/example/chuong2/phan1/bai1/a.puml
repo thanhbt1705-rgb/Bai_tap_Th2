@@ -1,0 +1,28 @@
+@startuml
+skinparam classAttributeIconSize 0
+class HinhChuNhat{
+-chieuDai: int
+-chieuRong: int
++HinhChuNhat()
++HinhChuNhat(chieuDai: int, chieuRong: int)
++tinhChuVi(): int
++tinhDienTich(): int
++hienThi(): void
+}
+
+class Hinh{
+    +Hinh()
+}
+
+class TamGiac{
+    -canhday: int
+    -chieucao: int  
+    +TamGiac()
+    +tinhChuVi(): int   
+    +tinhDienTich(): int
+}
+
+Hinh <|-- HinhChuNhat
+Hinh <|-- TamGiac
+@enduml
+
